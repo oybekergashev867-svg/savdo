@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UzGrape — O'zbekiston uzumini eksport qilish platformasi</title>
+  <meta name="description" content="O'zbekistonning barcha uzum navlarini xorijga buyurtma qiling: narx, yetib borish sanasi va hujjatlar oldindan aniq. Sovutgichli avto va aviayuk.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='10' cy='14' r='5.2' fill='%235b3a9a'/%3E%3Ccircle cx='21.5' cy='14' r='5.2' fill='%237a58b8'/%3E%3Ccircle cx='15.8' cy='22' r='5.2' fill='%23d6678f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>O'zbekiston uzumi buyurtmangiz manziliga sovutgichli yo'lda</h1>
+          <p class="lead">To'qqiz xil nav fermerlardan to'g'ridan-to'g'ri. Narxni, yetib borish sanasini va eksport hujjatlarini buyurtma berishdan oldin bilasiz.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#kalkulyator">Narx va muddatni hisoblash</a>
+            <a class="btn btn-ghost" href="#kuzatish">Buyurtmani kuzatish</a>
+          </div>
+          <dl class="hero-facts" id="hero-facts"></dl>
+        </div>
+
+        <div class="crate" id="kalkulyator">
+          <div class="crate-grapes" id="crate-grapes" aria-hidden="true"></div>
+          <form class="quote-card" id="quote-form" novalidate aria-label="Narx va yetkazish muddati kalkulyatori">
+            <div class="skeleton" style="height:320px"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="katalog">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>O'zbekiston uzumining to'qqiz navi</h2>
+          <p>Narx 1 kg uchun, zavod chiqish narxi. Qoldiq real vaqtda ombor bilan bog'langan.</p>
+        </div>
+        <div class="filters">
+          <div class="field search"><label for="f-q" class="sr-only">Qidirish</label>
+            <span id="ic-search"></span>
+            <input class="input" id="f-q" type="search" placeholder="Nav yoki hudud bo'yicha qidirish" autocomplete="off">
+          </div>
+          <div class="field"><label for="f-region">Hudud</label>
+            <select class="select" id="f-region"><option value="all">Barcha hududlar</option></select></div>
+          <div class="field"><label for="f-sort">Saralash</label>
+            <select class="select" id="f-sort">
+              <option value="name">Nomi bo'yicha</option>
+              <option value="price_asc">Arzonidan</option>
+              <option value="price_desc">Qimmatidan</option>
+              <option value="sweet">Shirinligi bo'yicha</option>
+              <option value="stock">Qoldig'i bo'yicha</option>
+            </select></div>
+          <label class="check-pill"><input type="checkbox" id="f-stock"> Faqat mavjudlari</label>
+        </div>
+        <div class="catalog" id="catalog" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section band" id="yetkazish" style="padding:76px 0">
+      <div class="wrap deliver-grid">
+        <div>
+          <h2 style="font-size:clamp(1.9rem,3.4vw,2.7rem);text-wrap:balance">Yetib borish vaqti buyurtmadan oldin ma'lum</h2>
+          <p class="ink-2" style="margin:16px 0 30px;max-width:30em">Muddat qadoqlash, bojxona, yo'l va qabul qilish bosqichlaridan yig'iladi. Buyurtma berganingizdan keyin har bir bosqichni kuzatasiz.</p>
+          <div class="promises" id="promises"></div>
+        </div>
+        <div class="dest-table">
+          <table>
+            <thead><tr><th>Davlat</th><th>Qabul shahri</th><th><span id="th-truck"></span>Avto</th><th><span id="th-air"></span>Avia</th></tr></thead>
+            <tbody id="dest-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kuzatish">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Buyurtmangiz hozir qayerda?</h2>
+          <p>Buyurtma kodini kiriting. Bosqich, taxminiy joylashuv va yetib borish sanasi ko'rinadi.</p>
+        </div>
+        <div class="track-box">
+          <form class="track-form" id="track-form">
+            <label class="sr-only" for="track-code">Buyurtma kodi</label>
+            <input class="input" id="track-code" placeholder="UZG-XXXXXX" maxlength="14" autocomplete="off" spellcheck="false">
+            <button class="btn btn-primary" type="submit">Kuzatish</button>
+          </form>
+          <p class="track-demo" id="track-demo" hidden></p>
+          <div id="track-result" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Birinchi buyurtmangizni bugun rasmiylashtiring</h2>
+      <p>Hisob oching, bir nechta navni bir buyurtmaga qo'shing va bitta tugma bilan Commercial Invoice hamda Packing List oling.</p>
+      <div class="row">
+        <a class="btn btn-primary" href="/login.html#register">Mijoz hisobini ochish</a>
+        <a class="btn btn-ghost" href="/login.html" style="border-color:var(--ink)">Mijoz paneliga kirish</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="/" style="margin-bottom:10px"><span id="foot-mark"></span><span>UzGrape</span></a>
+        <p id="foot-company"></p>
+      </div>
+      <div><h4>Platforma</h4>
+        <ul>
+          <li><a href="#katalog">Uzum navlari</a></li>
+          <li><a href="#kalkulyator">Narx kalkulyatori</a></li>
+          <li><a href="#kuzatish">Buyurtmani kuzatish</a></li>
+        </ul></div>
+      <div><h4>Kirish</h4>
+        <ul>
+          <li><a href="/login.html">Mijoz paneli</a></li>
+          <li><a href="/admin-login.html">Administrator paneli</a></li>
+        </ul></div>
+    </div>
+  </footer>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/tracker.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Administrator paneli — UzGrape</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body data-role="admin">
+  <div class="auth admin">
+    <aside class="auth-art">
+      <a class="brand" href="/"><span id="brand-mark"></span><span>UzGrape</span></a>
+      <div style="position:relative;z-index:2">
+        <h1>Boshqaruv paneli</h1>
+        <p>Oldi-sotdi, kirdi-chiqdi, oylik va yillik hisobotlar hamda uzumga bo'lgan talab bir ekranda.</p>
+        <ul id="perks"></ul>
+      </div>
+      <a href="/" style="color:#b7abc7;position:relative;z-index:2">← Bosh sahifaga qaytish</a>
+    </aside>
+
+    <section class="auth-form">
+      <div class="auth-card">
+        <form id="login-form" class="stack" novalidate>
+          <div><h2>Administrator kirishi</h2><p class="ink-2">Faqat vakolatli xodimlar uchun.</p></div>
+          <div class="field"><label for="l-email">Email</label><input class="input" id="l-email" type="email" autocomplete="username" required></div>
+          <div class="field"><label for="l-pass">Parol</label><input class="input" id="l-pass" type="password" autocomplete="current-password" required></div>
+          <div class="form-error" id="l-error" hidden role="alert"></div>
+          <button class="btn btn-primary btn-block" type="submit">Panelga kirish</button>
+          <div class="demo-note" id="demo-note" hidden></div>
+          <p class="hint">Mijozmisiz? <a href="/login.html">Mijoz paneliga o'ting</a></p>
+        </form>
+      </div>
+    </section>
+  </div>
+  <script src="/js/config.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

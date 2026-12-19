@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Administrator paneli — UzGrape</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <div class="mobile-bar">
+    <a class="brand" href="/"><span id="m-mark"></span><span>UzGrape</span></a>
+    <button class="btn btn-ghost btn-icon" id="menu-btn" aria-label="Menyu" aria-expanded="false" aria-controls="sidebar"></button>
+  </div>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Administrator menyusi">
+      <a class="brand" href="/"><span id="s-mark"></span><span>UzGrape</span></a>
+      <nav class="side-nav" id="side-nav"></nav>
+      <div class="side-foot" id="side-foot"></div>
+    </aside>
+    <main class="main" id="view" tabindex="-1"></main>
+  </div>
+  <script src="/js/config.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/tracker.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

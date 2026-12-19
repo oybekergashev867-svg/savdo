@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Eksport hujjati — UzGrape</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/print.css">
+</head>
+<body class="doc-page">
+  <div class="doc-toolbar">
+    <div class="wrap">
+      <a class="btn btn-ghost btn-sm" id="back" href="/">← Orqaga</a>
+      <div class="tabs" role="group" aria-label="Hujjat turi">
+        <button type="button" data-type="invoice" aria-pressed="true">Commercial Invoice</button>
+        <button type="button" data-type="packing-list" aria-pressed="false">Packing List</button>
+      </div>
+      <span class="grow"></span>
+      <span class="hint hide-sm">Chop etish oynasida «PDF sifatida saqlash» ni tanlang</span>
+      <button class="btn btn-accent btn-sm" id="print" type="button">Chop etish / PDF</button>
+    </div>
+  </div>
+  <main id="sheet-host" aria-live="polite"><div class="sheet"><div class="skeleton" style="height:400px"></div></div></main>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/document.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mijoz paneli — UzGrape</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body data-role="customer">
+  <div class="auth">
+    <aside class="auth-art">
+      <a class="brand" href="/"><span id="brand-mark"></span><span>UzGrape</span></a>
+      <div class="auth-vines" id="vines" aria-hidden="true"></div>
+      <div>
+        <h1>Mijoz paneli: buyurtmangiz hammasi bir joyda</h1>
+        <p>Bir nechta navni bitta buyurtmaga qo'shing, yetib borish sanasini oldindan biling va yo'ldagi yukni kuzating.</p>
+        <ul id="perks"></ul>
+      </div>
+      <a href="/" class="muted" style="color:#b7abc7;position:relative;z-index:2">← Bosh sahifaga qaytish</a>
+    </aside>
+
+    <section class="auth-form">
+      <div class="auth-card">
+        <div class="seg" role="tablist" style="margin-bottom:26px" id="tabs">
+          <label><input type="radio" name="tab" value="login" checked><span>Kirish</span></label>
+          <label><input type="radio" name="tab" value="register"><span>Ro'yxatdan o'tish</span></label>
+        </div>
+
+        <form id="login-form" class="stack" novalidate>
+          <div><h2>Xush kelibsiz</h2><p class="ink-2">Email va parolingiz bilan kiring.</p></div>
+          <div class="field"><label for="l-email">Email</label><input class="input" id="l-email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="l-pass">Parol</label><input class="input" id="l-pass" type="password" autocomplete="current-password" required></div>
+          <div class="form-error" id="l-error" hidden role="alert"></div>
+          <button class="btn btn-primary btn-block" type="submit">Kirish</button>
+          <div class="demo-note" id="demo-note" hidden></div>
+        </form>
+
+        <form id="register-form" class="stack" novalidate hidden>
+          <div><h2>Mijoz hisobini oching</h2><p class="ink-2">Bir daqiqa ichida tayyor. Buyurtma berish bepul.</p></div>
+          <div class="form-grid">
+            <div class="field span-2"><label for="r-name">Ism-familiya</label><input class="input" id="r-name" autocomplete="name" required></div>
+            <div class="field span-2"><label for="r-company">Kompaniya <span class="muted">(ixtiyoriy)</span></label><input class="input" id="r-company" autocomplete="organization"></div>
+            <div class="field"><label for="r-email">Email</label><input class="input" id="r-email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="r-phone">Telefon</label><input class="input" id="r-phone" type="tel" autocomplete="tel" placeholder="+7 900 000 00 00" required></div>
+            <div class="field span-2"><label for="r-country">Mamlakat</label><input class="input" id="r-country" list="countries" autocomplete="country-name" required><datalist id="countries"></datalist></div>
+            <div class="field span-2"><label for="r-pass">Parol</label><input class="input" id="r-pass" type="password" autocomplete="new-password" minlength="8" required><span class="hint">Kamida 8 belgi, harf va raqam bilan.</span></div>
+          </div>
+          <div class="form-error" id="r-error" hidden role="alert"></div>
+          <button class="btn btn-primary btn-block" type="submit">Hisob ochish</button>
+        </form>
+      </div>
+    </section>
+  </div>
+  <script src="/js/config.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
